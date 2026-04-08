@@ -1,0 +1,11 @@
+{
+  "name": "cordova-plugin-local-file-server",
+  "version": "1.0.0",
+  "description": "Serve local files via HTTP with range request support for WKWebView video playback",
+  "cordova": {
+    "id": "cordova-plugin-local-file-server",
+    "platforms": ["ios"]
+  },
+  "keywords": ["cordova", "ios", "video", "file-server", "wkwebview"],
+  "license": "MIT"
+}
